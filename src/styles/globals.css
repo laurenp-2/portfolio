@@ -564,8 +564,8 @@ dd { margin: 0; }
 }
 
 /* Projects now reuse the research-grid/research-entry pattern exactly —
-   three equal squares per row, same expand-in-place interaction. Six
-   projects render as two independent rows; each row keeps its own
+   three equal squares per row, same expand-in-place interaction. Projects
+   render as independent rows; each row keeps its own
    expand/condense state (handled in Projects.tsx by scoping which id is
    "open" per row). */
 .project-grid-row + .project-grid-row { margin-top: clamp(.75rem, 2vw, 1.5rem); }

@@ -79,6 +79,30 @@ export const researchItems: ResearchItem[] = [
 
 export const projectItems: ProjectItem[] = [
   {
+    id: "ports",
+    title: "PORTS",
+    description: "Terminal utility for inspecting TCP listeners and safely stopping the processes that own them.",
+    details: [
+      "Built a Go CLI that lists TCP listeners, filters by port, and reports stable process metadata; it uses Linux's native /proc data when available and lsof on macOS.",
+      "Added an interactive terminal picker, machine-readable JSON output, and focused commands for finding or terminating the process behind a busy port.",
+      "Designed safeguards around process termination: the tool never targets PID 1, itself, or unknown owners, and warns before acting on root-owned, privileged-port, or ancestor processes.",
+    ],
+    tags: ["go", "cli", "tcp networking", "terminal ui", "developer tooling"],
+    links: [{ label: "github", href: "https://github.com/laurenp-2/ports-picker" }],
+  },
+  {
+    id: "commitmsg",
+    title: "COMMITMSG",
+    description: "Local-first Git commit-message suggestions powered by an Ollama model running on your machine.",
+    details: [
+      "Built a Go command-line tool and prepare-commit-msg hook that pre-fills commit editors with suggestions or prints multiple options directly in the terminal.",
+      "Reads only the staged diff, excludes generated files, lockfiles, and binaries, then preserves whole hunks while allocating context across changed files so large edits do not crowd out smaller ones.",
+      "Keeps code and credentials local by talking only to Ollama, and makes the installed hook fail open so an unavailable model never blocks a normal git commit.",
+    ],
+    tags: ["go", "ollama", "git hooks", "local-first ai", "developer tooling"],
+    links: [{ label: "github", href: "https://github.com/laurenp-2/commitmsg" }],
+  },
+  {
     id: "ai-credit-analysis-agent",
     title: "AI CREDIT ANALYSIS AGENT",
     description:
