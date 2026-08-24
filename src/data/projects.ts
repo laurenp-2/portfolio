@@ -103,6 +103,24 @@ export const projectItems: ProjectItem[] = [
     links: [{ label: "github", href: "https://github.com/laurenp-2/commitmsg" }],
   },
   {
+    id: "dev-dashboard",
+    title: "DEV DASHBOARD",
+    description: "VS Code sidebar for staying focused with a Pomodoro timer, live Git session stats, and a persistent todo list.",
+    details: [
+      "Built a VS Code Webview dashboard with configurable focus and break timers, start/pause/reset controls, session-complete notifications, and a status-bar countdown.",
+      "Tracks a development session's Git activity—including branch, commits, files changed, insertions, and deletions—across committed, staged, and unstaged work.",
+      "Persists workspace-specific todos and exposes settings for the timer lengths and Git refresh interval, so the dashboard stays useful between editor sessions.",
+    ],
+    tags: ["vs code extension", "typescript", "pomodoro", "git stats", "developer productivity"],
+    links: [
+      { label: "github", href: "https://github.com/laurenp-2/vscode-pomodoro" },
+      {
+        label: "marketplace",
+        href: "https://marketplace.visualstudio.com/items?itemName=laurenp-2.dev-sidebar-dashboard",
+      },
+    ],
+  },
+  {
     id: "ai-credit-analysis-agent",
     title: "AI CREDIT ANALYSIS AGENT",
     description:
