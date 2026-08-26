@@ -27,7 +27,7 @@ To run this project locally, follow these steps:
 3. Install dependencies:
    `npm install`
 4. Start the development server:
-   `npm start`
+   `npm run dev`
 5. Open your browser and visit: `http://localhost:3000`
 
 ## Contact
@@ -35,4 +35,3 @@ To run this project locally, follow these steps:
 *   **Email:** laurenpothuru100@gmail.com
 *   **LinkedIn:** [linkedin.com/in/lauren-pothuru](https://www.linkedin.com/in/lauren-pothuru/)
 *   **GitHub:** [github.com/laurenp-2](https://github.com/laurenp-2)
-
