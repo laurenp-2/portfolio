@@ -37,6 +37,16 @@ export const experienceGroups: ExperienceGroup[] = [
     label: "Work Experience",
     items: [
       {
+        id: "datadog",
+        organization: "Datadog",
+        role: "Incoming Software Engineer Intern",
+        date: "JUN 2027 - SEP 2027",
+        bullets: [
+          "Joining Datadog's engineering organization, which builds observability and security products. Team assignment and project details are pending.",
+        ],
+        tags: [],
+      },
+      {
         id: "junior-ai",
         organization: "Junior AI",
         role: "Software Engineer Intern",

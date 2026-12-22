@@ -115,7 +115,10 @@ export function Projects() {
     <div className="projects-page">
       <div className="projects-content">
         <section className="research-section" aria-labelledby="research-title">
-          <h1 className="page-handwritten-heading" id="research-title">research</h1>
+          <div className="projects-section__heading">
+            <h1 className="page-handwritten-heading" id="research-title">research</h1>
+            <p className="interaction-hint">Click a card to view details</p>
+          </div>
           <div className="research-grid">
             {researchTiles.map((item) => (
               <ExpandingTile item={item} key={item.id} openId={openResearchId} onToggle={toggleResearch} />
@@ -124,7 +127,10 @@ export function Projects() {
         </section>
 
         <section className="projects-section" aria-labelledby="projects-title">
-          <h2 className="page-handwritten-heading" id="projects-title">projects</h2>
+          <div className="projects-section__heading">
+            <h2 className="page-handwritten-heading" id="projects-title">projects</h2>
+            <p className="interaction-hint">Click a card to view details</p>
+          </div>
           {projectRows.map((row, rowIndex) => {
             const openIdInRow = row.some((item) => item.id === openProjectId) ? openProjectId : null;
             return (

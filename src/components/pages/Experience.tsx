@@ -13,7 +13,10 @@ export function Experience() {
 
           return (
             <section className="experience-group" key={group.id} aria-labelledby={`${group.id}-label`}>
-              <h2 className="experience-group__label" id={`${group.id}-label`}>{group.label}</h2>
+              <div className="experience-group__heading">
+                <h2 className="experience-group__label" id={`${group.id}-label`}>{group.label}</h2>
+                <p className="interaction-hint">Click a row to view details</p>
+              </div>
               <div className="experience-group__rule" />
               <div className="experience-group__rows">
                 {group.items.map((item) => {

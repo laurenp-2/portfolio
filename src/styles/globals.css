@@ -308,8 +308,26 @@ dd { margin: 0; }
 
 .experience-group + .experience-group { margin-top: clamp(4.8rem, 8vh, 6.25rem); }
 
+.experience-group__heading,
+.projects-section__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+}
+
+.experience-group__heading { margin-bottom: 1.1rem; }
+
+.interaction-hint {
+  font-size: .6875rem;
+  font-weight: 500;
+  letter-spacing: .04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
 .experience-group__label {
-  margin-bottom: 1.1rem;
   font-size: .9375rem;
   font-weight: 400;
   letter-spacing: .05em;
@@ -348,6 +366,12 @@ dd { margin: 0; }
   line-height: 1;
   text-transform: uppercase;
   transition: font-size 220ms ease, padding 220ms ease;
+}
+
+.experience-row__trigger:hover .experience-row__organization,
+.experience-row__trigger:focus-visible .experience-row__organization {
+  text-decoration: underline;
+  text-underline-offset: .15em;
 }
 
 .experience-row__role,
@@ -432,8 +456,7 @@ dd { margin: 0; }
 
 .projects-section { margin-top: clamp(4rem, 8vh, 6rem); }
 
-.research-section > .page-handwritten-heading,
-.projects-section > .page-handwritten-heading { margin-bottom: clamp(2rem, 5vh, 3rem); }
+.projects-section__heading { margin-bottom: clamp(2rem, 5vh, 3rem); }
 
 .research-grid {
   display: flex;
@@ -470,7 +493,7 @@ dd { margin: 0; }
   flex: 1 1 auto;
   align-items: end;
   border: 0;
-  padding: .7rem .6rem;
+  padding: .7rem 2rem .7rem .6rem;
   background: transparent;
   color: var(--ink);
   cursor: pointer;
@@ -483,6 +506,23 @@ dd { margin: 0; }
   text-decoration: none;
   text-transform: uppercase;
   transition: flex-basis 300ms ease, padding 220ms ease;
+}
+
+.research-tile::after {
+  position: absolute;
+  top: .55rem;
+  right: .65rem;
+  width: .9rem;
+  height: .9rem;
+  background:
+    linear-gradient(var(--ink), var(--ink)) center / 100% 1px no-repeat,
+    linear-gradient(var(--ink), var(--ink)) center / 1px 100% no-repeat;
+  content: "";
+  opacity: .8;
+}
+
+.research-entry.is-open .research-tile::after {
+  background: linear-gradient(var(--ink), var(--ink)) center / 100% 1px no-repeat;
 }
 
 .research-entry.is-open .research-tile {
